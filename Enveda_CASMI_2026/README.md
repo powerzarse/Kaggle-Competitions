@@ -171,3 +171,11 @@ Baustein B: rund 80 Minuten.
 - Fazit Bausteine A, B, B2: Alle technisch lauffähig, keiner bewegt den Public Score. Weitere GPU-Zeit in diese Richtung
   lohnt sich ohne eigene Validierungsmöglichkeit nicht.
 - 6.129 Teams, eigener Rang 1.002 (0.509). Silber/Bronze 0.509 (1.082 Teams), ab 0.510 nur 191 Teams, Gold 0.522.
+
+## Medaillen-Check 29.11.2026
+- **Enveda:** 6.264 Teams, eigener Rang 1.253 (0.509). Silber/Bronze 0.511 (470 Teams genau dort), Gold 0.526.
+  Höchster belegter öffentlicher Score: 0.511 (junlaii casmi26-v35-kmax1, von alexchilton als 59029061 reproduziert).
+  Höhere Angaben (0.518–0.522, gengsr/rajrajak99/adityaraj0612-Ableger) sind nur Zielwerte. Eine Kopie mit 0.511 läge
+  wegen des Zeit-Tiebreaks hinter den 470 Teams (etwa Rang 770) → keine Abgabe.
+- **Name That LLM:** 7.397 Teams, eigener Rang 627 (0.728) → inzwischen Bronze statt Silber. Silbergrenze 0.729
+  (Rang 369), Bronze 0.727 (Rang 739). Öffentlich mehrere 0.730-Notebooks (u. a. ozertuu 0-730-residual-sibling-gating).
