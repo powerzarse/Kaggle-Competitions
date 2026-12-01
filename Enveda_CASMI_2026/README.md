@@ -71,7 +71,7 @@ pip install kaggle
 | 26.11. | `frigid_r3` (Baustein B, Rang 3) | 0.509 |
 | 27.11. | `frigid_focus_r1` (B2, schwache Gruppe, Rang 1 ab Sim 0.9) | 0.509 |
 | 27.11. | `frigid_focus_r2` (B2, schwache Gruppe, Rang 2) | 0.509 |
-| 01.12. | `exp355_icegl_0514` (adityaraj0612, ICEBERG+GLACIER, unverändert; Abgabe 59204771) | ausstehend |
+| 01.12. | `exp355_icegl_0514` (adityaraj0612, ICEBERG+GLACIER, unverändert; Abgabe 59204771) | **0.514** |
 
 ## Stand 17.11.2026
 - 5.448 Teams. Bronze-Grenze 0.492 (Rang 544), Silber 0.492 (Rang 272), Gold 0.504 (Rang 20).
@@ -189,6 +189,9 @@ Baustein B: rund 80 Minuten.
   als 59176352 reproduziert). Laut ihm halten 108 Teams 0.514 und 137 liegen darüber → eine neue 0.514-Abgabe käme
   etwa auf Rang 246, also Silber. Alle Datensätze öffentlich, ICEBERG/GLACIER mit echten MassSpecGym-Checkpoints.
   → unverändert übernommen (`kaggle/exp355_icegl_0514/`), Commit-Lauf 12:00 fertig, abgegeben als 59204771.
+  **Ergebnis (21:00):** 0.514 reproduziert → Rang 444 von 6.458 = **Bronze** (Bronze bis Rang 645 bei 0.512). Silber
+  endet bei Rang 322 mitten im 0.514-Block (301 Teams, Ränge 178–478); wegen des Zeit-Tiebreaks reicht 0.514 nicht.
+  Für Silber braucht es **0.515** (54 Teams, Ränge 124–177), Gold liegt bei 0.531 (Rang 22).
 - **Name That LLM:** 7.599 Teams, eigener Rang 859 (0.728) → **keine Medaille mehr**. Silber 0.730 (Rang 379),
   Bronze 0.729 (Rang 759). Öffentlich belegt 0.730 (lightningv08 0-730-qwen3-8-27b-pb115-54-feature-glm-vote,
   goodpjw2008 paired-lb-ablations-lb-0-730); 353 Teams stehen auf 0.730, nur 105 darüber.
