@@ -29,6 +29,7 @@ Enveda_CASMI_2026/
 │   ├── build_variant_r1judge.py  erzeugt r1judge_gap150/ und r1judge_gap075/ (Baustein A)
 │   ├── vt_0509/                öffentliche 0.509-Basis (ishankarnick, Virtual-NP-Tier), unverändert
 │   ├── build_variant_frigid.py   erzeugt frigid_r2/ und frigid_r3/ (Baustein B)
+│   ├── exp355_icegl_0514/      adityaraj0612 exp355 (0.511 + ICEBERG/GLACIER-Isomer-Fusion), unverändert
 │   └── build_variant_gnps.py   erzeugt network_0488_gnps/ aus network_0488/
 └── data/                       nicht im Git
 ```
@@ -179,3 +180,14 @@ Baustein B: rund 80 Minuten.
   wegen des Zeit-Tiebreaks hinter den 470 Teams (etwa Rang 770) → keine Abgabe.
 - **Name That LLM:** 7.397 Teams, eigener Rang 627 (0.728) → inzwischen Bronze statt Silber. Silbergrenze 0.729
   (Rang 369), Bronze 0.727 (Rang 739). Öffentlich mehrere 0.730-Notebooks (u. a. ozertuu 0-730-residual-sibling-gating).
+
+## Medaillen-Check 01.12.2026
+- **Enveda:** 6.417 Teams, eigener Rang 1.538 (0.509). Silber/Bronze 0.512 (Rang 320/641), Gold 0.529; nur 298 Teams
+  liegen über 0.512. Neuer belegter Score: **0.514** (adityaraj0612 casmi26-exp355-0511-icegl-only: ozertuu 0.511 plus
+  Vorwärts-MS/MS-Modelle ICEBERG 2.1 und GLACIER, die nur gleiche-Summenformel-Isomere umsortieren; von alexchilton
+  als 59176352 reproduziert). Laut ihm halten 108 Teams 0.514 und 137 liegen darüber → eine neue 0.514-Abgabe käme
+  etwa auf Rang 246, also Silber. Alle Datensätze öffentlich, ICEBERG/GLACIER mit echten MassSpecGym-Checkpoints.
+  → unverändert übernommen (`kaggle/exp355_icegl_0514/`) und abgegeben.
+- **Name That LLM:** 7.599 Teams, eigener Rang 859 (0.728) → **keine Medaille mehr**. Silber 0.730 (Rang 379),
+  Bronze 0.729 (Rang 759). Öffentlich belegt 0.730 (lightningv08 0-730-qwen3-8-27b-pb115-54-feature-glm-vote,
+  goodpjw2008 paired-lb-ablations-lb-0-730); 353 Teams stehen auf 0.730, nur 105 darüber.
