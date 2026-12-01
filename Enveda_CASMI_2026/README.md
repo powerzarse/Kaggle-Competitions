@@ -71,6 +71,7 @@ pip install kaggle
 | 26.11. | `frigid_r3` (Baustein B, Rang 3) | 0.509 |
 | 27.11. | `frigid_focus_r1` (B2, schwache Gruppe, Rang 1 ab Sim 0.9) | 0.509 |
 | 27.11. | `frigid_focus_r2` (B2, schwache Gruppe, Rang 2) | 0.509 |
+| 01.12. | `exp355_icegl_0514` (adityaraj0612, ICEBERG+GLACIER, unverändert; Abgabe 59204771) | ausstehend |
 
 ## Stand 17.11.2026
 - 5.448 Teams. Bronze-Grenze 0.492 (Rang 544), Silber 0.492 (Rang 272), Gold 0.504 (Rang 20).
@@ -187,7 +188,7 @@ Baustein B: rund 80 Minuten.
   Vorwärts-MS/MS-Modelle ICEBERG 2.1 und GLACIER, die nur gleiche-Summenformel-Isomere umsortieren; von alexchilton
   als 59176352 reproduziert). Laut ihm halten 108 Teams 0.514 und 137 liegen darüber → eine neue 0.514-Abgabe käme
   etwa auf Rang 246, also Silber. Alle Datensätze öffentlich, ICEBERG/GLACIER mit echten MassSpecGym-Checkpoints.
-  → unverändert übernommen (`kaggle/exp355_icegl_0514/`) und abgegeben.
+  → unverändert übernommen (`kaggle/exp355_icegl_0514/`), Commit-Lauf 12:00 fertig, abgegeben als 59204771.
 - **Name That LLM:** 7.599 Teams, eigener Rang 859 (0.728) → **keine Medaille mehr**. Silber 0.730 (Rang 379),
   Bronze 0.729 (Rang 759). Öffentlich belegt 0.730 (lightningv08 0-730-qwen3-8-27b-pb115-54-feature-glm-vote,
   goodpjw2008 paired-lb-ablations-lb-0-730); 353 Teams stehen auf 0.730, nur 105 darüber.
