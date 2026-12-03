@@ -73,7 +73,7 @@ pip install kaggle
 | 27.11. | `frigid_focus_r1` (B2, schwache Gruppe, Rang 1 ab Sim 0.9) | 0.509 |
 | 27.11. | `frigid_focus_r2` (B2, schwache Gruppe, Rang 2) | 0.509 |
 | 01.12. | `exp355_icegl_0514` (adityaraj0612, ICEBERG+GLACIER, unverändert; Abgabe 59204771) | **0.514** |
-| 03.12. | `v66ag_overlay_0520` (kozykappa V66AG + Formel-Overlay + ICE+GL, unverändert) | ausstehend |
+| 03.12. | `v66ag_overlay_0520` (kozykappa V66AG + Formel-Overlay + ICE+GL, unverändert; Abgabe 59308294) | ausstehend |
 
 ## Stand 17.11.2026
 - 5.448 Teams. Bronze-Grenze 0.492 (Rang 544), Silber 0.492 (Rang 272), Gold 0.504 (Rang 20).
@@ -209,7 +209,8 @@ Baustein B: rund 80 Minuten.
   zwar die NLC-Variante, sein Code enthält die NLC-Zelle aber nicht → die NLC-Variante ist nicht belegt.
   Alle 16 Datensätze und die Kernel-Quelle (popwenman scorer-train-v80) öffentlich. ICEBERG/GLACIER-Datensätze sind
   nicht eingebunden, der ICE+GL-Schritt wird also übersprungen – genauso wie in der gemessenen 0.520-Abgabe.
-  → unverändert übernommen (`kaggle/v66ag_overlay_0520/`) und abgegeben.
+  → unverändert übernommen (`kaggle/v66ag_overlay_0520/`). Commit-Lauf stand wegen GPU-Kontingent ~4h in der
+  Warteschlange, fertig 15:26 UTC, abgegeben als 59308294.
 - **Name That LLM:** 7.896 Teams, eigener Rang 965 (0.729, eigene Abgabe vom 02.12.) → keine Medaille (Bronze 0.729
   endet bei Rang 789, wir sind wegen des Zeit-Tiebreaks dahinter). Silber 0.730 (Rang 394; 0.730-Block Ränge 115–582),
   0.731 = 7 Teams (Ränge 108–114). Eine neue 0.730 käme auf ~Rang 583 = Bronze, für Silber braucht es **0.731**.
