@@ -171,7 +171,12 @@ GLM-5.3 / GLM-5.3-Flash bewerteten Open-Pool-Texten statt der LogReg nur auf tra
 | **V21** | 0.724 (lumibee v69, PB-115-Likelihood) | unverändert geforkt, neue Basis ([`kaggle/public_724/`](kaggle/public_724/README.md)) | **0.724** |
 | V22 | V21 | PB-115-Kopf auf train + 4.734 Prefix-B-Pool-Texte, klassenweise ausgeglichen w0.5 ([Experiment 17](experiments/17_pb115_pool/README.md), Simulation auf echten Prefix-B-Daten −0,34) | nicht abgegeben |
 | **V23** | 0.727 (lightningv08, Qwen-Reader 3,5 % + PB-115 0.40 + Sibling Odds) | unverändert geforkt, neue Basis ([`kaggle/public_727/`](kaggle/public_727/README.md)) | **0.727** |
-| V24a / V24b | V23 | svc4 des Kerns neu gefittet ohne / mit markbarney-Texten ([Experiment 18](experiments/18_matched_readers/README.md)) | gebaut, Commit OK |
+| V24a / V24b | V23 | svc4 des Kerns neu gefittet (Pool v15 statt v13) ohne / mit markbarney-Texten ([Experiment 18](experiments/18_matched_readers/README.md)) | 0.717 / 0.718 |
+| V25 | 0.729 (areebbb, lightningv08 V52 + hybrid-alpha 0.45 + max-cover 0.40) | unverändert geforkt ([`kaggle/public_729/`](kaggle/public_729/README.md)) | 0.728 |
+| V26 / V26b | 0.730 (lightningv08, 54-Merkmal-GLM-Vote) | GLM-Segmentquellen auf jinghengwu umgestellt (jamesliebel-Mirrors am 30.11. geleert) ([`kaggle/public_730/`](kaggle/public_730/README.md)) | Commit gescheitert / Bewertungslauf gescheitert |
+| V26c | wie V26b | zusätzlich die zweite Namensprüfung (Zelle 6, nur im Bewertungslauf) umgestellt | 0.728 / 0.728 (2 Läufe) |
+| **V27** | 0.731 exp (kozykappa, mathleteutd-Ramp + Quote-Masken) | unverändert geforkt ([`kaggle/public_731/`](kaggle/public_731/README.md)) | **0.729** / 0.728 / 0.728 (3 Läufe) |
+| V28 | V27 | Zusatzleser TF-IDF-LR auf train + markbarney ohne GLM, prior-neutral, W 2.5 ([Experiment 19](experiments/19_mb_reader/README.md), Ersatz-Sim +0,84) | 0.724 |
 
 V15–V17: Der Spezialist schadet auf dem LB umso mehr, je stärker er wirkt (−0,5 bis −1,0), entgegen der Simulation (+0,4 bis +0,7). Zweite Widerlegung der Ersatz-Stack-Simulation für Nicht-GLM-Entscheidungen.
 
@@ -185,6 +190,13 @@ Gold (Platz 22) 0.743, Platz 1 0.776. Für 0.72 bräuchte es Platz ~62.
 
 **Stand 26.11.2026, abends:** V23 (lightningv08-Fork) 0.727 = Platz 111 von 7.175 (Silberzone). Bronze 0.720, Silber 0.724,
 Gold ~0.760, Platz 1 0.813.
+
+**Stand 02.12.2026:** V27 0.729 = Platz 843 von 7.680, knapp außerhalb Bronze (bis Platz 768, ebenfalls 0.729).
+Silber 0.730, Gold ~0.769. Identischer Code streut auf dieser Linie um ±0,002; die Medaillengrenze liegt mitten darin.
+Abends: V26c 0.728, damit Platz 909 von 7.797 (Bronze bis Platz 779 = 0.729, Silber ab Platz 389 = 0.730).
+
+**Stand 04.12.2026:** Platz 1.032 von 8.015 (0.729). Bronze bis Platz 801 (0.729), Silber ab Platz 400 (0.730).
+Wiederholte Abgaben V27 Lauf 3 und V26c Lauf 2: je 0.728. Von fünf Läufen auf der 0.730-Linie kam keiner auf 0.730.
 
 ## Ordnerstruktur
 
@@ -205,7 +217,8 @@ Name_That_LLM_2026/
 │   ├── 15_train_spec/    Familien-Spezialist nur auf train.csv, LB-Gegenprobe zu V15 (V20)
 │   ├── 16_paired_tokens/ gepaarte Token-Merkmale GLM-5.3 gegen Flash für den V6-Kopf (verworfen)
 │   ├── 17_pb115_pool/    Prefix-B-Pool-Daten für den PB-115-Kopf des 0.724-Notebooks (V22, verworfen)
-│   └── 18_matched_readers/ host-ähnliche markbarney-Texte für svc4 des 0.727-Kerns (V24a/b)
+│   ├── 18_matched_readers/ host-ähnliche markbarney-Texte für svc4 des 0.727-Kerns (V24a/b, verworfen)
+│   └── 19_mb_reader/     Zusatzleser auf train + markbarney im 0.730-Blend (V28, verworfen)
 ├── kaggle/               Notebook-Generatoren (build_notebook_*.py) + Kaggle-Metadaten
 │   ├── svm_pool/         Abgabe: LinearSVC (CPU, offline)
 │   ├── svm_oof/          OOF der SVM auf train.csv (CPU) für Ensemble-Gewichte

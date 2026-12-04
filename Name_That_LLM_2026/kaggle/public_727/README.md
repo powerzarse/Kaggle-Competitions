@@ -25,3 +25,7 @@ Abschluss-Audit. Abgabe 26.11. 11:09, Ref 58940981.
 Silber 0.724, Gold ~0.760, Platz 1 0.813). Neue Basis statt V21 (0.724).
 
 Push: `.venv/bin/kaggle kernels push -p kaggle/public_727/v23_fork`
+
+## V24a / V24b (`v24a_svc4/`, `v24b_svc4/`, `build_v24_svc4mb.py`)
+V23 + svc4 des Kerns neu gefittet (Pool v15 ungefiltert) ohne / mit markbarney. Public LB **0.717 / 0.718** →
+verworfen; der Pool-Zuwachs v13→v15 schadet svc4 (siehe `experiments/18_matched_readers/README.md`).

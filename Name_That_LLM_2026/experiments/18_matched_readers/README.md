@@ -61,4 +61,34 @@ ankommt, zeigt nur das LB.
 - Commit-Läufe V24a/V24b 26.11. 13:43/13:45 OK (Prüfzelle „svc4 weights ok“, keine Fehler; Einhängepfad der
   Kernel-Ausgabe wechselt zwischen `/kaggle/input/notebooks/linuszarse/…` und `/kaggle/input/ntl-svc4-markbarney/`, das
   rekursive glob findet beide).
-- Abgabe beider (sauberer A/B-Vergleich) nach Rücksprache.
+- Abgaben 26.11. (User-Go): V24b Ref 58966367; V24a zweimal „A system error. Please try resubmitting“ (Version 1,
+  zählte nicht), Notebook unverändert als Version 2 neu gepusht, Commit OK, abgegeben Ref 58966460. Scores ausstehend.
+
+## LB-Ergebnis Runde 1 (27.11.)
+| Version | svc4 | Public LB |
+|---|---|---|
+| V23 | Original (Pool v13) | **0.727** |
+| V24a | neu gefittet, Pool v15 ungefiltert, ohne markbarney | 0.717 |
+| V24b | neu gefittet, Pool v15 ungefiltert, mit markbarney | 0.718 |
+
+Der Neufit allein kostet −1,0 Pp.; markbarney bringt darauf +0,1 (Rauschen). Ursache vermutlich der Pool: v13 ≈
+v14-Zeilen mit leerer `origin_hint` (190.252 von 190.588; die übrigen 33.588 Zeilen = `gen` 20.400 aus
+drjcfmd/ntl-generated-v2 und diverse Proxy-Generierungen entsprechen dem Zuwachs v13→v14 von 33.252). V24 enthielt
+diese 33,6k plus 14,9k neue v15-Zeilen. svc4 (Blendgewicht 12) reagiert also stark auf die Pool-Zusammensetzung.
+
+## Runde 2: Pool ≈ v13 (`kaggle/svc4_p13/`, Kernel `linuszarse/ntl-svc4-p13`)
+Pool = v15 ∩ Id-Liste (privater Datensatz `linuszarse/ntl-pool-v13-ids`), sonst wie Runde 1. Treuetest „p13ohne“ gegen
+das Original entscheidet, ob „p13mit“ ohne eigene Kontroll-Abgabe sauber testbar ist.
+
+Ergebnis (`models/18_matched_readers/svc4_p13_out/`): Pool 173.810 Zeilen (Original 166.145). Treuetest auf den
+ungesehenen markbarney-Texten: argmax gleich wie Original **0.70**, Zeilen-r 0.958 – also *weiter* weg als Runde 1
+(v15 ungefiltert: 0.80 / 0.977). Die v13-Rekonstruktion über `origin_hint` trifft das Original nicht; die −1,0 Pp. von
+V24a lassen sich nicht auf die neuen Pool-Zeilen zurückführen. Das Original ist mit den öffentlichen Angaben nicht
+nachbaubar (vermutlich andere Textaufbereitung/Deduplizierung im nicht mehr öffentlichen areebbb-Notebook oder
+geänderte Pool-Texte zwischen den Versionen).
+
+## Fazit
+Verworfen. Jeder Neufit von svc4 kostet ~1 Pp. auf dem LB; der Gewinn durch markbarney (V24b − V24a = +0,1) liegt im
+Rauschen und ist viel kleiner als der Verlust. Gewinn im Einzelleser (OOF +1,07) kam – wie bei Exp. 12/15 – im
+Ensemble kaum an. Einzige noch denkbare Variante ohne Neufit-Verlust: Original-Gewichte + (mit − ohne) aus derselben
+Runde (lineare Übertragung des markbarney-Effekts), erwartet ≈ +0,1 → nicht abgegeben.
