@@ -31,6 +31,7 @@ Enveda_CASMI_2026/
 │   ├── build_variant_frigid.py   erzeugt frigid_r2/ und frigid_r3/ (Baustein B)
 │   ├── exp355_icegl_0514/      adityaraj0612 exp355 (0.511 + ICEBERG/GLACIER-Isomer-Fusion), unverändert
 │   ├── v66ag_overlay_0520/     kozykappa v66ag-overlay-ice-gl (V66AG-Analog-Kanal + Formel-Overlay), unverändert
+│   ├── isofusion_as355_0521/   kozykappa isomer-fusion-as355 (0.520 + GLACIER-Policy AS355), unverändert
 │   └── build_variant_gnps.py   erzeugt network_0488_gnps/ aus network_0488/
 └── data/                       nicht im Git
 ```
@@ -73,7 +74,8 @@ pip install kaggle
 | 27.11. | `frigid_focus_r1` (B2, schwache Gruppe, Rang 1 ab Sim 0.9) | 0.509 |
 | 27.11. | `frigid_focus_r2` (B2, schwache Gruppe, Rang 2) | 0.509 |
 | 01.12. | `exp355_icegl_0514` (adityaraj0612, ICEBERG+GLACIER, unverändert; Abgabe 59204771) | **0.514** |
-| 03.12. | `v66ag_overlay_0520` (kozykappa V66AG + Formel-Overlay + ICE+GL, unverändert; Abgabe 59308294) | ausstehend |
+| 03.12. | `v66ag_overlay_0520` (kozykappa V66AG + Formel-Overlay + ICE+GL, unverändert; Abgabe 59308294) | **0.520** |
+| 04.12. | `isofusion_as355_0521` (kozykappa 0.520 mit GLACIER-Policy AS355, unverändert) | ausstehend |
 
 ## Stand 17.11.2026
 - 5.448 Teams. Bronze-Grenze 0.492 (Rang 544), Silber 0.492 (Rang 272), Gold 0.504 (Rang 20).
@@ -216,3 +218,10 @@ Baustein B: rund 80 Minuten.
   0.731 = 7 Teams (Ränge 108–114). Eine neue 0.730 käme auf ~Rang 583 = Bronze, für Silber braucht es **0.731**.
   Öffentlich kein Notebook mit gemessenem Score ≥ 0.731; amanatar „0.731+“ nennt keine Abgabenummer, verweist aber
   auf einen 0.731-Fork von sultent/k3rn3l („NTL 0731 quote-mask queue ramp“).
+- **Ergebnis 0.520-Abgabe (04.12. 00:30 UTC):** 0.520 reproduziert, aber über Nacht ist der 0.520-Block auf 431 Teams
+  (Ränge 265–695) gewachsen → Rang **672** von 6.709, Bronze endet bei Rang 670 → **2 Ränge außerhalb**. Silber und
+  Bronze liegen jetzt beide bei 0.520 (Rang 335/670); 0.521 = 164 Teams (Ränge 101–264), Gold 0.535 (Rang 23).
+- **Nachgelegt:** kozykappa `casmi26-lb-0-521-isomer-fusion-as355` = das 0.520-Notebook mit einer Änderung
+  (`ICEGL_GL_POLICY` 'H1N1' → 'AS355'). alexchilton hat genau diesen Code (36 Code-Zellen bytegleich, gleiche Datensätze)
+  als Abgabe **59305127 mit 0.521** gemessen. → unverändert übernommen (`kaggle/isofusion_as355_0521/`) und abgegeben;
+  erwartet etwa Rang 265 = Silber.
