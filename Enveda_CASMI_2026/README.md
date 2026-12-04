@@ -75,7 +75,7 @@ pip install kaggle
 | 27.11. | `frigid_focus_r2` (B2, schwache Gruppe, Rang 2) | 0.509 |
 | 01.12. | `exp355_icegl_0514` (adityaraj0612, ICEBERG+GLACIER, unverändert; Abgabe 59204771) | **0.514** |
 | 03.12. | `v66ag_overlay_0520` (kozykappa V66AG + Formel-Overlay + ICE+GL, unverändert; Abgabe 59308294) | **0.520** |
-| 04.12. | `isofusion_as355_0521` (kozykappa 0.520 mit GLACIER-Policy AS355, unverändert) | ausstehend |
+| 04.12. | `isofusion_as355_0521` (kozykappa 0.520 mit GLACIER-Policy AS355, unverändert; Abgabe 59326066) | ausstehend |
 
 ## Stand 17.11.2026
 - 5.448 Teams. Bronze-Grenze 0.492 (Rang 544), Silber 0.492 (Rang 272), Gold 0.504 (Rang 20).
@@ -223,5 +223,6 @@ Baustein B: rund 80 Minuten.
   Bronze liegen jetzt beide bei 0.520 (Rang 335/670); 0.521 = 164 Teams (Ränge 101–264), Gold 0.535 (Rang 23).
 - **Nachgelegt:** kozykappa `casmi26-lb-0-521-isomer-fusion-as355` = das 0.520-Notebook mit einer Änderung
   (`ICEGL_GL_POLICY` 'H1N1' → 'AS355'). alexchilton hat genau diesen Code (36 Code-Zellen bytegleich, gleiche Datensätze)
-  als Abgabe **59305127 mit 0.521** gemessen. → unverändert übernommen (`kaggle/isofusion_as355_0521/`) und abgegeben;
+  als Abgabe **59305127 mit 0.521** gemessen. → unverändert übernommen (`kaggle/isofusion_as355_0521/`), Commit-Lauf
+  fertig 01:14 UTC, abgegeben als 59326066;
   erwartet etwa Rang 265 = Silber.
