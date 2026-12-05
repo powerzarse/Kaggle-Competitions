@@ -32,6 +32,7 @@ Enveda_CASMI_2026/
 │   ├── exp355_icegl_0514/      adityaraj0612 exp355 (0.511 + ICEBERG/GLACIER-Isomer-Fusion), unverändert
 │   ├── v66ag_overlay_0520/     kozykappa v66ag-overlay-ice-gl (V66AG-Analog-Kanal + Formel-Overlay), unverändert
 │   ├── isofusion_as355_0521/   kozykappa isomer-fusion-as355 (0.520 + GLACIER-Policy AS355), unverändert
+│   ├── weakstrat_0524/         omerfarukmerey: schwache Gruppe bekommt die Liste vor Overlay/AN2/ICE+GL, unverändert
 │   └── build_variant_gnps.py   erzeugt network_0488_gnps/ aus network_0488/
 └── data/                       nicht im Git
 ```
@@ -76,6 +77,7 @@ pip install kaggle
 | 01.12. | `exp355_icegl_0514` (adityaraj0612, ICEBERG+GLACIER, unverändert; Abgabe 59204771) | **0.514** |
 | 03.12. | `v66ag_overlay_0520` (kozykappa V66AG + Formel-Overlay + ICE+GL, unverändert; Abgabe 59308294) | **0.520** |
 | 04.12. | `isofusion_as355_0521` (kozykappa 0.520 mit GLACIER-Policy AS355, unverändert; Abgabe 59326066) | **0.521** |
+| 05.12. | `weakstrat_0524` (omerfarukmerey rerank-only-where-it-helps, unverändert) | ausstehend |
 
 ## Stand 17.11.2026
 - 5.448 Teams. Bronze-Grenze 0.492 (Rang 544), Silber 0.492 (Rang 272), Gold 0.504 (Rang 20).
@@ -231,3 +233,21 @@ Baustein B: rund 80 Minuten.
   **0.522** (33 Teams, Ränge 113–145), Gold 0.536 (Rang 23).
   Öffentliche Notebooks mit 0.522+ im Titel (torrreeesss 0522-multice-fusion, panyizhouhahaha pub0525-nlc,
   mohitnehete2005 apex-525) nennen keinen gemessenen Score mit Abgabenummer → keine Abgabe.
+
+## Medaillen-Check 05.12.2026
+- **Enveda:** 6.861 Teams. Unser 0.521 ist auf Rang 799 abgerutscht → **keine Medaille**. Grenzen: Gold 0.538
+  (Rang 23), Silber 0.522 (Rang 343; 0.522-Block 405 Teams, Ränge 190–594), Bronze 0.521 (Rang 686; Block 595–1021).
+  0.523 = 51 Teams (Ränge 139–189), 0.524 = 28 Teams (Ränge 111–138).
+  → Für Silber braucht es 0.523+; eine neue 0.522 käme nur auf ~Rang 595 (Bronze).
+- **Kandidat:** omerfarukmerey `casmi26-lb-0-524-rerank-only-where-it-helps`: die beiden 0.521-Notebooks (koushikrudra
+  Overlay+GLI mit AN2-Analog-Insert, kozykappa GLACIER-Policy AS355) zusammengeführt; in der schwachen Gruppe
+  (library_max < 0.825, keine extlib-Änderung, nur positiv; 270 von 400 sichtbaren Molekülen) wird die Liste von vor
+  Overlay, AN2 und ICE+GL genommen. Autor: „Public score 0.524. Version 1 made that submission“, mit Tabelle seiner
+  Abgaben (Merge allein 0.521). Kaggle führt das Notebook bei „scoreDescending“ als bestbewertetes öffentliches Notebook.
+  Alle 18 Datensätze öffentlich (jetzt mit ahmedberatozer casmi26-iceberg/glacier), Kernel-Quelle popwenman öffentlich.
+  → unverändert übernommen (`kaggle/weakstrat_0524/`) und abgegeben. Erwartet hinter dem 0.524-Block ~Rang 139 = Silber.
+  Andere Kandidaten: alexchilton 0.522 (jiyuhao1213 v214, Abgabe 59344256) – reicht nicht mehr für Silber.
+- **Name That LLM:** 8.167 Teams, eigener Rang 1.116 (0.729, Abgabe vom 04.12.) → keine Medaille. Silber 0.730
+  (Rang 408; 0.730-Block 541 Teams, Ränge 123–663), Bronze 0.729 (Rang 816; Block 664–1129). Eine neue 0.730 käme
+  auf ~Rang 664 = Bronze, Silber braucht **0.731** (12 Teams, Ränge 111–122). Bestes öffentliches Notebook laut Kaggle
+  weiter 0.730 (lightningv08); kein belegtes 0.731.
