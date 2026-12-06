@@ -77,7 +77,7 @@ pip install kaggle
 | 01.12. | `exp355_icegl_0514` (adityaraj0612, ICEBERG+GLACIER, unverändert; Abgabe 59204771) | **0.514** |
 | 03.12. | `v66ag_overlay_0520` (kozykappa V66AG + Formel-Overlay + ICE+GL, unverändert; Abgabe 59308294) | **0.520** |
 | 04.12. | `isofusion_as355_0521` (kozykappa 0.520 mit GLACIER-Policy AS355, unverändert; Abgabe 59326066) | **0.521** |
-| 05.12. | `weakstrat_0524` (omerfarukmerey rerank-only-where-it-helps, unverändert; Abgabe 59408096) | ausstehend |
+| 05.12. | `weakstrat_0524` (omerfarukmerey rerank-only-where-it-helps, unverändert; Abgabe 59408096) | **0.524** |
 
 ## Stand 17.11.2026
 - 5.448 Teams. Bronze-Grenze 0.492 (Rang 544), Silber 0.492 (Rang 272), Gold 0.504 (Rang 20).
@@ -247,6 +247,10 @@ Baustein B: rund 80 Minuten.
   Alle 18 Datensätze öffentlich (jetzt mit ahmedberatozer casmi26-iceberg/glacier), Kernel-Quelle popwenman öffentlich.
   → unverändert übernommen (`kaggle/weakstrat_0524/`) und abgegeben. Erwartet hinter dem 0.524-Block ~Rang 139 = Silber.
   Commit-Lauf stand ~10 h in der Kaggle-Warteschlange (QUEUED 10:43–20:40 UTC), Abgabe 59408096 um 20:50 UTC.
+  **Ergebnis 06.12.:** 0.524 reproduziert, aber Rang 384 von 6.949 = Bronze. Durch die Verzögerung kamen wir ans Ende
+  des 0.524-Blocks (336 Teams, Ränge 136–471). Silber endet bei Rang 347 mitten in diesem Block, Bronze bei 694 (0.522),
+  Gold 0.539. Silber braucht jetzt **0.525** (31 Teams). Öffentliche Kandidaten über 0.524: romantamrazov „Spectral Parallax“
+  (Kopie: ozertuu „0.524+“) steht bei scoreDescending ganz oben, nennt aber keinen gemessenen Score → nicht abgegeben.
   Andere Kandidaten: alexchilton 0.522 (jiyuhao1213 v214, Abgabe 59344256) – reicht nicht mehr für Silber.
 - **Name That LLM:** 8.167 Teams, eigener Rang 1.116 (0.729, Abgabe vom 04.12.) → keine Medaille. Silber 0.730
   (Rang 408; 0.730-Block 541 Teams, Ränge 123–663), Bronze 0.729 (Rang 816; Block 664–1129). Eine neue 0.730 käme
