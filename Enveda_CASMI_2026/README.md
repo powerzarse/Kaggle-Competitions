@@ -33,6 +33,7 @@ Enveda_CASMI_2026/
 │   ├── v66ag_overlay_0520/     kozykappa v66ag-overlay-ice-gl (V66AG-Analog-Kanal + Formel-Overlay), unverändert
 │   ├── isofusion_as355_0521/   kozykappa isomer-fusion-as355 (0.520 + GLACIER-Policy AS355), unverändert
 │   ├── weakstrat_0524/         omerfarukmerey: schwache Gruppe bekommt die Liste vor Overlay/AN2/ICE+GL, unverändert
+│   ├── r1swap_0531/            sanpier: e160 + Analog-N12 + neuronaler Rang-1-Tausch auf ICE-blinden Listen, unverändert
 │   └── build_variant_gnps.py   erzeugt network_0488_gnps/ aus network_0488/
 └── data/                       nicht im Git
 ```
@@ -78,6 +79,7 @@ pip install kaggle
 | 03.12. | `v66ag_overlay_0520` (kozykappa V66AG + Formel-Overlay + ICE+GL, unverändert; Abgabe 59308294) | **0.520** |
 | 04.12. | `isofusion_as355_0521` (kozykappa 0.520 mit GLACIER-Policy AS355, unverändert; Abgabe 59326066) | **0.521** |
 | 05.12. | `weakstrat_0524` (omerfarukmerey rerank-only-where-it-helps, unverändert; Abgabe 59408096) | **0.524** |
+| 07.12. | `r1swap_0531` (sanpier neural rank-1 swap, unverändert) | ausstehend |
 
 ## Stand 17.11.2026
 - 5.448 Teams. Bronze-Grenze 0.492 (Rang 544), Silber 0.492 (Rang 272), Gold 0.504 (Rang 20).
@@ -256,3 +258,16 @@ Baustein B: rund 80 Minuten.
   (Rang 408; 0.730-Block 541 Teams, Ränge 123–663), Bronze 0.729 (Rang 816; Block 664–1129). Eine neue 0.730 käme
   auf ~Rang 664 = Bronze, Silber braucht **0.731** (12 Teams, Ränge 111–122). Bestes öffentliches Notebook laut Kaggle
   weiter 0.730 (lightningv08); kein belegtes 0.731.
+
+## Medaillen-Check 07.12.2026
+
+- **Enveda:** 7.039 Teams, eigener Rang **890** (0.524) → keine Medaille mehr. Gold 0.541 (Rang 24), Silber 0.527
+  (Rang 351; 0.527-Block 261 Teams, Ränge 130–390), Bronze 0.526 (Rang 703; Block 391–705). Eine neue 0.527 käme auf
+  ~Rang 391 = Bronze, Silber braucht **0.528**.
+  Kandidat: sanpier „CASMI26 LB 0.531 | Neural Rank-1 Swap“ – Autor: „Verified public LB 0.531. Version 1 scored 0.531“,
+  aktuelle Version nur Doku, Code identisch; Stufen e160 0.526 → Analog-N12 0.527 (von alexchilton mit Abgabe 59460879
+  bestätigt) → Rang-1-Tausch 0.531. Bei Kaggle „scoreDescending“ ganz oben. Alle 23 Datensätze + Kernel-Quelle öffentlich.
+  0.531-Block erst 7 Teams (Ränge 71–77) → unverändert übernommen (`kaggle/r1swap_0531/`) und abgegeben.
+- **Name That LLM:** 8.466 Teams, eigener Rang 1.271 (0.729) → keine Medaille. Silber 0.730 (Rang 423; Block 632 Teams,
+  Ränge 134–765), Bronze 0.729 (Rang 846; Block 766–1284). Eine neue 0.730 käme auf ~Rang 766 = **Bronze**, Silber braucht
+  0.731 (15 Teams). Öffentlich weiter nur 0.730 (lightningv08, kozykappa, areebbb); kein belegtes 0.731.
