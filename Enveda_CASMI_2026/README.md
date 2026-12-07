@@ -79,7 +79,7 @@ pip install kaggle
 | 03.12. | `v66ag_overlay_0520` (kozykappa V66AG + Formel-Overlay + ICE+GL, unverändert; Abgabe 59308294) | **0.520** |
 | 04.12. | `isofusion_as355_0521` (kozykappa 0.520 mit GLACIER-Policy AS355, unverändert; Abgabe 59326066) | **0.521** |
 | 05.12. | `weakstrat_0524` (omerfarukmerey rerank-only-where-it-helps, unverändert; Abgabe 59408096) | **0.524** |
-| 07.12. | `r1swap_0531` (sanpier neural rank-1 swap, unverändert; Abgabe 59490811) | ausstehend |
+| 07.12. | `r1swap_0531` (sanpier neural rank-1 swap, unverändert; Abgabe 59490811) | **0.531** |
 
 ## Stand 17.11.2026
 - 5.448 Teams. Bronze-Grenze 0.492 (Rang 544), Silber 0.492 (Rang 272), Gold 0.504 (Rang 20).
@@ -269,6 +269,8 @@ Baustein B: rund 80 Minuten.
   bestätigt) → Rang-1-Tausch 0.531. Bei Kaggle „scoreDescending“ ganz oben. Alle 23 Datensätze + Kernel-Quelle öffentlich.
   0.531-Block erst 7 Teams (Ränge 71–77) → unverändert übernommen (`kaggle/r1swap_0531/`) und abgegeben
   (Commit-Lauf 10:43–11:30 UTC, Abgabe 59490811).
+  **Ergebnis 07.12. abends:** 0.531 reproduziert → Rang **194** von 7.072 = **Silber**. Silbergrenze Rang 353 (0.527),
+  Bronze Rang 707 (0.527), Gold 0.542 (Rang 24). 0.531-Block jetzt 184 Teams (Ränge 84–267), Puffer bis Silber ~159 Ränge.
 - **Name That LLM:** 8.466 Teams, eigener Rang 1.271 (0.729) → keine Medaille. Silber 0.730 (Rang 423; Block 632 Teams,
   Ränge 134–765), Bronze 0.729 (Rang 846; Block 766–1284). Eine neue 0.730 käme auf ~Rang 766 = **Bronze**, Silber braucht
   0.731 (15 Teams). Öffentlich weiter nur 0.730 (lightningv08, kozykappa, areebbb); kein belegtes 0.731.
