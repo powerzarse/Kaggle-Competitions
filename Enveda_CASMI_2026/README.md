@@ -274,3 +274,17 @@ Baustein B: rund 80 Minuten.
 - **Name That LLM:** 8.466 Teams, eigener Rang 1.271 (0.729) → keine Medaille. Silber 0.730 (Rang 423; Block 632 Teams,
   Ränge 134–765), Bronze 0.729 (Rang 846; Block 766–1284). Eine neue 0.730 käme auf ~Rang 766 = **Bronze**, Silber braucht
   0.731 (15 Teams). Öffentlich weiter nur 0.730 (lightningv08, kozykappa, areebbb); kein belegtes 0.731.
+
+## Medaillen-Check 09.12.2026
+
+- **Enveda:** 7.188 Teams, eigener Rang **411** (0.531) → Bronze, Silber knapp verloren. Gold 0.546 (Rang 24), Silber
+  0.531 (Rang 359), Bronze 0.531 (Rang 718): der 0.531-Block ist auf 1.148 Teams angewachsen (Ränge 260–1407), beide
+  Grenzen liegen darin. Über 0.531: 0.532 (63 Teams, Ränge 197–259), 0.533 (31), 0.534 (18), 0.535 (38) …
+  Eine neue 0.532 käme auf ~Rang 260 = Silber.
+  Öffentlich: kein belegter Score über 0.531. mizeroluckygall „Six-Model Fusion + Neural Rank-1 Swap“ steht bei
+  scoreDescending oben, nennt aber keinen Score; banany338 „0.531 explained“ testet Varianten des Rang-1-Tauschs
+  (C2_CAP 20: 0.531, C2_LIB_GUARD 0.70: 0.531, C2_AGREE_A 3: ausstehend). alexchilton weiter bei 0.527.
+  → keine Abgabe.
+- **Name That LLM:** 8.771 Teams, eigener Rang 1.395 (0.729) → keine Medaille. Silber 0.730 (Rang 438; Block 714 Teams,
+  Ränge 151–864), Bronze 0.729 (Rang 877). Eine neue 0.730 käme auf ~Rang 865 = knapp Bronze. Silber braucht 0.731
+  (16 Teams). Öffentlich weiter nur 0.730; kein belegtes 0.731.
