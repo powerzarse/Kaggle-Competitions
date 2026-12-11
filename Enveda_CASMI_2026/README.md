@@ -288,3 +288,15 @@ Baustein B: rund 80 Minuten.
 - **Name That LLM:** 8.771 Teams, eigener Rang 1.395 (0.729) → keine Medaille. Silber 0.730 (Rang 438; Block 714 Teams,
   Ränge 151–864), Bronze 0.729 (Rang 877). Eine neue 0.730 käme auf ~Rang 865 = knapp Bronze. Silber braucht 0.731
   (16 Teams). Öffentlich weiter nur 0.730; kein belegtes 0.731.
+
+## Medaillen-Check 11.12.2026
+
+- **Enveda:** 7.268 Teams, eigener Rang **1.073** (0.531) → keine Medaille. Gold 0.549 (Rang 24), Silber 0.532
+  (Rang 363), Bronze 0.532 (Rang 726): der 0.532-Block hat 651 Teams (Ränge 326–976), beide Grenzen liegen darin.
+  Eine neue 0.532 käme auf ~Rang 977 = keine Medaille; eine **0.533** käme auf ~Rang 326 = **Silber**.
+  Öffentlich: cosmorin „0.532 Reproduction“ (Abgabe 59614013, 0.531-Stack + Rang-2–25-Fusion aus 12 Bewertern,
+  KEEP1), Kopien von mizeroluckygall und banany338. banany338-Varianten des Rang-1-Tauschs: Cap 20, Lib-Guard 0.70,
+  3-von-4 jeweils 0.531, Cap 40 0.527. Kein belegter Score über 0.532 → keine Abgabe (0.532 brächte nichts).
+- **Name That LLM:** 9.039 Teams, eigener Rang 1.522 (0.729) → keine Medaille. Silber und Bronze 0.730 (Ränge 451/903;
+  Block 770 Teams, Ränge 175–944): eine neue 0.730 käme auf ~Rang 945 = knapp keine Medaille; 0.731 käme auf ~Rang 175
+  = Silber. Öffentlich weiter nur 0.730.
