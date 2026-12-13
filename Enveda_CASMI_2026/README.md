@@ -313,3 +313,15 @@ Baustein B: rund 80 Minuten.
   zurück und dürfte privat nicht aufholen.
 - Auswahl auf kaggle.com → Wettbewerb → „Submissions“ → bei bis zu 2 Abgaben „Select“ anhaken. Ohne Auswahl nimmt
   Kaggle automatisch die besten Public Scores (hier ebenfalls 59490811 + 59408096).
+
+## Medaillen-Check 13.12.2026
+
+- **Enveda:** Stand wie in der Final-Auswahl oben (Rang 1.678, 0.531; Silber 0.534, Bronze 0.532). Keine neuen
+  öffentlichen Notebooks mit belegtem Score über 0.532 → keine Abgabe.
+- **Name That LLM:** 9.334 Teams, eigener Rang 1.850 (0.729) → keine Medaille. Das Feld hat sich stark bewegt:
+  Gold 0.785 (Rang 28), Silber 0.734 (Rang 466; Block 331 Teams, Ränge 271–601), Bronze 0.730 (Rang 933; Block 539
+  Teams, Ränge 849–1387). Neue 0.734 → ~Rang 602 = Bronze; neue **0.735** → ~Rang 271 = **Silber**.
+  Belegt öffentlich: areebbb „The Model Lineup“ **V66 = 0.735** (scriptVersionId 381670330; romanrozen-IceFire-v4-
+  Einstellungen: GLM-Anteil 0.55, Class-LM-Gewicht 0.6). romanrozen „IceFire v4 Ember“ selbst ohne eigenen Score.
+  kozykappa „0.737 baseline“: 0.737 nur als „reported“, Zusatzschritt noch ungewertet. Autoren selbst: gleicher Code
+  streut um ±0.002. Nicht abgegeben (NTL gibt der Nutzer selbst ab).
