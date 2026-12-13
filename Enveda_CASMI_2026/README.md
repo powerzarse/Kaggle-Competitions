@@ -300,3 +300,16 @@ Baustein B: rund 80 Minuten.
 - **Name That LLM:** 9.039 Teams, eigener Rang 1.522 (0.729) → keine Medaille. Silber und Bronze 0.730 (Ränge 451/903;
   Block 770 Teams, Ränge 175–944): eine neue 0.730 käme auf ~Rang 945 = knapp keine Medaille; 0.731 käme auf ~Rang 175
   = Silber. Öffentlich weiter nur 0.730.
+
+## Final-Auswahl 13.12.2026 (Ende 14.12. 23:59 UTC)
+
+- Leaderboard: 7.321 Teams, eigener Rang **1.678** (0.531) → öffentlich keine Medaille. Gold 0.554 (Rang 24),
+  Silber 0.534 (Rang 366; Block 61 Teams, Ränge 348–408), Bronze 0.532 (Rang 732; Block 1.130 Teams, Ränge 486–1615).
+  Öffentlich weiter kein belegter Score über 0.532 (cosmorin 0.532, Abgabe 59614013).
+- Unsere besten Abgaben: 59490811 (0.531, sanpier Rang-1-Tausch), 59408096 (0.524, omerfarukmerey STRAT ohne
+  Rang-1-Tausch), 59326066 (0.521), 59308294 (0.520), 59204771 (0.514), 58949933 (0.509, FRIGID Rang 2).
+- Empfehlung Final-Auswahl: **59490811** (bester Public Score) + **59408096** (gleiche Basis ohne den neuronalen
+  Rang-1-Tausch – Absicherung, falls der Tausch nur auf dem Public-Teil hilft). FRIGID 58949933 (0.509) liegt 0.022
+  zurück und dürfte privat nicht aufholen.
+- Auswahl auf kaggle.com → Wettbewerb → „Submissions“ → bei bis zu 2 Abgaben „Select“ anhaken. Ohne Auswahl nimmt
+  Kaggle automatisch die besten Public Scores (hier ebenfalls 59490811 + 59408096).
