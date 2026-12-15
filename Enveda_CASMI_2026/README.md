@@ -325,3 +325,17 @@ Baustein B: rund 80 Minuten.
   Einstellungen: GLM-Anteil 0.55, Class-LM-Gewicht 0.6). romanrozen „IceFire v4 Ember“ selbst ohne eigenen Score.
   kozykappa „0.737 baseline“: 0.737 nur als „reported“, Zusatzschritt noch ungewertet. Autoren selbst: gleicher Code
   streut um ±0.002. Nicht abgegeben (NTL gibt der Nutzer selbst ab).
+
+## Medaillen-Check 15.12.2026 – Enveda beendet
+
+- **Enveda (Ende 14.12. 23:59 UTC):** Private Scores sind sichtbar, die Leaderboard-Datei zeigt aber noch den Public-
+  Stand (Rang 2.031 von 7.425 mit 0.531; Silber 0.535, Bronze 0.532) – die private Endwertung ist noch nicht
+  veröffentlicht. Private Scores unserer Abgaben (Public → Private):
+  59490811 0.531 → 0.364 · 59408096 0.524 → 0.364 · 59326066 0.521 → 0.363 · 59308294 0.520 → 0.363 ·
+  59204771 0.514 → 0.366 · FRIGID 58949933 0.509 → 0.362 · 58564337 / 58520931 0.495 → **0.367** (bester privater).
+  Public und Private korrelieren kaum: alle Pipelines landen privat bei 0.359–0.367.
+- **Name That LLM:** 9.646 Teams, eigener Rang 2.242 (0.729) → keine Medaille. Gold 0.791 (Rang 29), Silber 0.738
+  (Rang 482; Block 282 Teams, Ränge 303–584), Bronze 0.736 (Rang 964). Neue 0.739 → ~Rang 303 = Silber.
+  Belegt öffentlich: lightningv08 „0.743 | Qwen3.8-27B + Kimi + Paired ATLAS“ **V65 = 0.743** (scriptVersionId
+  382980027, von areebbb bestätigt) → ~Rang 141 = Silber; kozykappa V51 = 0.741 (scriptVersionId 382762375).
+  Nicht abgegeben (NTL gibt der Nutzer selbst ab).
