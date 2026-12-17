@@ -339,3 +339,12 @@ Baustein B: rund 80 Minuten.
   Belegt öffentlich: lightningv08 „0.743 | Qwen3.8-27B + Kimi + Paired ATLAS“ **V65 = 0.743** (scriptVersionId
   382980027, von areebbb bestätigt) → ~Rang 141 = Silber; kozykappa V51 = 0.741 (scriptVersionId 382762375).
   Nicht abgegeben (NTL gibt der Nutzer selbst ab).
+
+## Medaillen-Check 17.12.2026
+
+- **Name That LLM:** Nutzer hat am 16.12. selbst vier Varianten abgegeben (lightningv08 V65 + ATLAS-Gewicht 0.44/0.48,
+  aikhmelnytskyy 0.744): bester Public Score **0.744** → Rang **258** von 10.039 = **Silber** 🥈. Silbergrenze Rang 501
+  (0.744; Block 776 Teams, Ränge 189–964), Bronze Rang 1.003 (0.743), Gold 0.793 (Rang 30). Puffer ~243 Ränge.
+  Öffentlich kein belegter Score über 0.744 (alexchilton, areebbb, mizeroluckygall jeweils 0.744).
+- **Enveda:** Die Leaderboard-Datei zeigt weiter Public-Scores (Rang 1.966 von 7.276 mit 0.531; Teamzahl von 7.425
+  auf 7.276 gesunken – vermutlich Bereinigung vor der Endwertung). Private Endwertung noch nicht veröffentlicht.
