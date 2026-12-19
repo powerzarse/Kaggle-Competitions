@@ -348,3 +348,11 @@ Baustein B: rund 80 Minuten.
   Öffentlich kein belegter Score über 0.744 (alexchilton, areebbb, mizeroluckygall jeweils 0.744).
 - **Enveda:** Die Leaderboard-Datei zeigt weiter Public-Scores (Rang 1.966 von 7.276 mit 0.531; Teamzahl von 7.425
   auf 7.276 gesunken – vermutlich Bereinigung vor der Endwertung). Private Endwertung noch nicht veröffentlicht.
+
+## Medaillen-Check 19.12.2026
+
+- **Name That LLM:** Nutzer hat am 18./19.12. kozykappa „[LB 0.754] Qwen3.8-27B NF4 Weight 2.20“ abgegeben (Lauf 1 über
+  9 h, Lauf 2 = **0.754**; Gewicht 2.3 = 0.752). Rang **417** von 10.365 = **Silber** 🥈. Silbergrenze Rang 518 (0.752;
+  Block 265 Teams, Ränge 459–723), Bronze Rang 1.036 (0.745), Gold 0.795. 0.754-Block 316 Teams (Ränge 120–435) → Puffer
+  ~100 Ränge. Öffentlich kein belegter Score über 0.754.
+- **Enveda:** unverändert, Leaderboard-Datei zeigt weiter Public-Stand (Rang 1.966, 0.531); private Endwertung offen.
