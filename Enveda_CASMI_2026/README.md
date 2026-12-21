@@ -356,3 +356,15 @@ Baustein B: rund 80 Minuten.
   Block 265 Teams, Ränge 459–723), Bronze Rang 1.036 (0.745), Gold 0.795. 0.754-Block 316 Teams (Ränge 120–435) → Puffer
   ~100 Ränge. Öffentlich kein belegter Score über 0.754.
 - **Enveda:** unverändert, Leaderboard-Datei zeigt weiter Public-Stand (Rang 1.966, 0.531); private Endwertung offen.
+
+## Medaillen-Check 21.12.2026
+
+- **Name That LLM:** 10.701 Teams, eigener Rang **746** (0.754) → nur noch **Bronze**. Silber und Bronze liegen beide im
+  0.754-Block (677 Teams, Ränge 507–1183; Silbergrenze Rang 535). Letzte eigene Abgabe 20.12.: kozykappa Adaptive
+  Ensemble Refinement = 0.753. Darüber: 0.755 (148 Teams, Ränge 359–506), 0.756 (171, ab 188), 0.757 (40, ab 148).
+  Neue 0.755 → ~Rang 507 = knapp Silber; neue **0.756** → ~Rang 359 = Silber mit Puffer.
+  Belegt öffentlich: lightningv08 „0.756 | Qwen3.8-27B + Kimi + Cross-Family ATLAS“ (von maratsaratov als „public LB
+  0.756“ bestätigt; Basis wellkilo V3 = 0.755, scriptVersionId 385281963). maratsaratov selbst: 0.756 + Flash Morphology
+  Gate (evereschen 0.755) – kombiniert, noch ohne eigenen Score. Laufzeit knapp am 9-h-Limit (lightningv08 V17/V21
+  scheiterten daran). Nicht abgegeben (NTL gibt der Nutzer selbst ab).
+- **Enveda:** unverändert (Rang 1.966 im Public-Stand), private Endwertung weiter nicht veröffentlicht.
