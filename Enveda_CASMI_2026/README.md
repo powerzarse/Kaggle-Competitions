@@ -368,3 +368,15 @@ Baustein B: rund 80 Minuten.
   Gate (evereschen 0.755) – kombiniert, noch ohne eigenen Score. Laufzeit knapp am 9-h-Limit (lightningv08 V17/V21
   scheiterten daran). Nicht abgegeben (NTL gibt der Nutzer selbst ab).
 - **Enveda:** unverändert (Rang 1.966 im Public-Stand), private Endwertung weiter nicht veröffentlicht.
+
+## Medaillen-Check 23.12.2026 (nach Kaggle-Rate-Limit um 10:41 und 13:02 UTC erst um 15:04 UTC)
+
+- **Name That LLM:** 11.173 Teams, eigener Rang **1.348** (0.757, maratsaratov 0.756 + Flash Morphology Gate, 22.12.;
+  lightningv08 0.758 vom selben Tag ohne Score) → **keine Medaille**. Das Feld ist in zwei Tagen um ~0.011 gestiegen:
+  Gold 0.798 (Rang 32), Silber **0.765** (Rang 558; Block 143 Teams, Ränge 473–615), Bronze 0.758 (Rang 1.117;
+  Block 251 Teams, Ränge 985–1235). 0.764-Block 276 Teams (616–891). Neue 0.765 → ~Rang 616 = Bronze; neue
+  **0.766+** → ≤ Rang 473 = Silber.
+  Belegt öffentlich: dennis6886 „GLM Review and Sibling Odds“ **V47 = 0.768** (scriptVersionId 386805974, von areebbb
+  bestätigt); banany338 V40 = 0.767 (scriptVersionId 386666111); lightningv08 Bi-Cluster V4 = 0.766 (386503093).
+  Nicht abgegeben (NTL gibt der Nutzer selbst ab).
+- **Enveda:** unverändert (Rang 1.966 im Public-Stand); private Endwertung weiter nicht veröffentlicht.
