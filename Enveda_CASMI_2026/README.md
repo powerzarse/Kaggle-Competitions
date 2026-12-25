@@ -380,3 +380,14 @@ Baustein B: rund 80 Minuten.
   bestätigt); banany338 V40 = 0.767 (scriptVersionId 386666111); lightningv08 Bi-Cluster V4 = 0.766 (386503093).
   Nicht abgegeben (NTL gibt der Nutzer selbst ab).
 - **Enveda:** unverändert (Rang 1.966 im Public-Stand); private Endwertung weiter nicht veröffentlicht.
+
+## Medaillen-Check 25.12.2026
+
+- **Name That LLM:** 11.447 Teams, eigener Rang **2.019** (0.757, keine neue Abgabe seit 22.12.) → keine Medaille.
+  Gold 0.806 (Rang 32), Silber **0.769** (Rang 572; Block 290 Teams, Ränge 516–805), Bronze 0.767 (Rang 1.144;
+  Block 184 Teams, Ränge 1105–1288). Neue 0.768 → ~Rang 1.105 = knapp Bronze; neue **0.770+** → ≤ Rang 516 = Silber.
+  Belegt öffentlich: omerfarukmerey „0.773 | Four Bi-Cluster Readers + Gemma-4 31B NF4“ **V2 = 0.773** (scriptVersionId
+  387163159, „code cells byte for byte the version that scored 0.773“, T4×2) und areebbb „0.773 | Who Wrote It?“
+  **V73 = 0.773** (387631767). 0.773-Block 138 Teams (Ränge 231–368) → neue 0.773 ≈ Rang 369 = Silber.
+  Nicht abgegeben (NTL gibt der Nutzer selbst ab).
+- **Enveda:** unverändert (Rang 1.966 im Public-Stand); private Endwertung weiter nicht veröffentlicht.
