@@ -391,3 +391,15 @@ Baustein B: rund 80 Minuten.
   **V73 = 0.773** (387631767). 0.773-Block 138 Teams (Ränge 231–368) → neue 0.773 ≈ Rang 369 = Silber.
   Nicht abgegeben (NTL gibt der Nutzer selbst ab).
 - **Enveda:** unverändert (Rang 1.966 im Public-Stand); private Endwertung weiter nicht veröffentlicht.
+
+## Medaillen-Check 27.12.2026
+
+- **Name That LLM:** 11.745 Teams, eigener Rang **2.624** (0.757, keine neue Abgabe seit 22.12.) → keine Medaille.
+  Gold 0.819 (Rang 33), Silber **0.776** (Rang 587; Block 322 Teams, Ränge 546–867), Bronze 0.775 (Rang 1.174;
+  Block 323 Teams, Ränge 868–1190). Die 0.773 vom 25.12. reicht nicht mehr (→ ~Rang 1.551). Neue **0.777+** → ≤ Rang
+  546 = Silber; 0.780 (84 Teams, ab Rang 154) → ~Rang 238.
+  Belegt öffentlich: nomechka „0.769 to 0.780 · Four equal votes study“: eigener Lauf mit allen vier Bi-Cluster-Lesern
+  gleich gewichtet (0.209075) = **0.780** (Kontrolle 0.769, Abgabe 60461543). Umsetzungen: maratsaratov „0.780 | Equal
+  Bi-Cluster four readers“ (0.776-Code von lightningv08 + gleiche Gewichte, eine Zeile geändert), gatewood „How to Hit
+  0.780“. Nicht abgegeben (NTL gibt der Nutzer selbst ab).
+- **Enveda:** unverändert (Rang 1.966 im Public-Stand); private Endwertung weiter nicht veröffentlicht.
