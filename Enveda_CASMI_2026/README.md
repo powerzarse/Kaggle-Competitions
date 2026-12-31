@@ -403,3 +403,17 @@ Baustein B: rund 80 Minuten.
   Bi-Cluster four readers“ (0.776-Code von lightningv08 + gleiche Gewichte, eine Zeile geändert), gatewood „How to Hit
   0.780“. Nicht abgegeben (NTL gibt der Nutzer selbst ab).
 - **Enveda:** unverändert (Rang 1.966 im Public-Stand); private Endwertung weiter nicht veröffentlicht.
+
+## Medaillen-Check 29.12.2026 – ausgefallen
+
+Kaggle-API um 10:41 und 12:42 UTC rate-limited (429); kein Stand erhoben.
+
+## Medaillen-Check 31.12.2026
+
+- **Name That LLM:** 12.398 Teams, eigener Rang **3.569** (0.757, keine neue Abgabe seit 22.12.) → keine Medaille.
+  Gold 0.835 (Rang 34). Silber (Rang 619) **und** Bronze (Rang 1.239) liegen beide im 0.785-Block (925 Teams,
+  Ränge 397–1321): eine neue 0.785 landet auf ~Rang 1.322 = **keine Medaille**. Neue **0.786+** → ≤ Rang 397 = Silber.
+  Belegt öffentlich: areebbb „0.796 | Six Replies, Four Readers“ **Version 47 = 0.796** (0.785-Pipeline + Writer-Modell
+  Qwen3-14B-Base mit LoRA chelseathng/ntl-clm14-c1 als letzter Schritt; bestätigt von gatewood und mzishran; 0.796-Block
+  86 Teams ab Rang 147 → neue 0.796 ≈ Rang 233 = Silber). T4, ohne Internet. Nicht abgegeben (NTL gibt der Nutzer selbst ab).
+- **Enveda:** unverändert (Rang 1.966 im Public-Stand); private Endwertung weiter nicht veröffentlicht.
