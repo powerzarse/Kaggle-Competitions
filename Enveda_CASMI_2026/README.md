@@ -417,3 +417,14 @@ Kaggle-API um 10:41 und 12:42 UTC rate-limited (429); kein Stand erhoben.
   Qwen3-14B-Base mit LoRA chelseathng/ntl-clm14-c1 als letzter Schritt; bestätigt von gatewood und mzishran; 0.796-Block
   86 Teams ab Rang 147 → neue 0.796 ≈ Rang 233 = Silber). T4, ohne Internet. Nicht abgegeben (NTL gibt der Nutzer selbst ab).
 - **Enveda:** unverändert (Rang 1.966 im Public-Stand); private Endwertung weiter nicht veröffentlicht.
+
+## Medaillen-Check 01.01.2027
+
+- **Name That LLM:** 12.537 Teams, eigener Rang **3.785** (0.757, keine neue Abgabe seit 22.12.) → keine Medaille.
+  Gold 0.835 (Rang 35), Silber **0.796** (Rang 626; Block 700 Teams, Ränge 303–1002), Bronze 0.790 (Rang 1.253).
+  Die areebbb-0.796 vom 31.12. ist Allgemeingut geworden: neue 0.796 → ~Rang 1.003 = nur Bronze. Neue **0.797+**
+  → ≤ Rang 303 = Silber (0.797-Block 46 Teams ab Rang 257).
+  Belegt öffentlich: omerfarukmerey „0.797 | Retrained Readers and Close-Call Writer“ (01.01., **Public LB 0.797** laut
+  Autor; Ablationstabelle 0.786 → 0.795 → 0.797; Phi-4 und Qwen3.8-27B nachtrainiert; T4×2, ohne Internet; 25
+  öffentliche Datensätze). Noch ohne unabhängige Bestätigung. Nicht abgegeben (NTL gibt der Nutzer selbst ab).
+- **Enveda:** unverändert (Rang 1.966 im Public-Stand); private Endwertung weiter nicht veröffentlicht.
